@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: September 19, 2026 --><html lang="pt-br" dir="ltr"
+<!-- Last Published: September 20, 2026 --><html lang="pt-br" dir="ltr"
       data-wc-theme-default="dark"
       data-hbb-relurl="/">
   
@@ -1295,6 +1295,23 @@
       
       
       
+        
+        
+        
+
+
+
+
+
+
+
+
+
+
+  
+
+
+      
     
   
   
@@ -1626,6 +1643,8 @@
 
 
 
+
+  <script src="/js/hb-animations.min.3446e27903fd763100a25a046c490ff55f4ec01913e127bae1c7b8d3ede7a9f7.js" integrity="sha256-NEbieQP9djEAoloEbEkP9V9OwBkT4Se64ce40&#43;3nqfc="></script>
 
 
 
@@ -2555,7 +2574,7 @@
   
 
   
-  <section id="section-collection" class="relative  hbb-section blox-collection  " >
+  <section id="section-portfolio" class="relative  hbb-section blox-portfolio  " >
     
     
     <div class="home-section-bg " >
@@ -2576,28 +2595,9 @@
 
 
 
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
   
-
-
 
 
 
@@ -2609,14 +2609,214 @@
 
   
     
+    
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+  
     
       
     
   
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   
+    
+    
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+
+    
+      
+      
+      
+      
+        
+      
+      
+    
   
+
+  
+    
+    
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+
+    
+      
+      
+      
+      
+        
+      
+      
+    
+      
+      
+      
+      
+        
+      
+      
+    
+      
+      
+      
+      
+        
+      
+      
+    
+      
+      
+      
+      
+        
+      
+      
+    
+  
+
+  
+    
+    
+    
+    
+    
+    
+      
+        
+      
+    
+    
+
+    
+      
+      
+      
+      
+        
+      
+      
+    
+      
+      
+      
+      
+        
+      
+      
+    
+      
+      
+      
+      
+        
+      
+      
+    
+      
+      
+      
+      
+        
+      
+      
+    
+      
+      
+      
+      
+        
+      
+      
+    
+  
+
+
+
+
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
   
     
   
@@ -2638,532 +2838,728 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16" x-data="{ activeFilter: &#34;active&#34; }">
   
   
-
-
-
-
-
-
-  
-
-
-
-
-  
-
-  
-
-  
-
-  
-
-  
-
-
-
-
-
-
-
-
-
-<div class="flex flex-col items-center max-w-prose mx-auto gap-3 justify-center px-6 md:px-0">
-
-  <div class="mb-6 text-3xl font-bold text-gray-900 dark:text-white">
-    Projetos
+  <div class="text-center mb-12">
+    
+    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+      Projetos
+    </h2>
+    
+    
   </div>
 
   
-</div>
-
-
-<div class="flex flex-col items-center px-6">
-
   
-  
-
-
-<div class="container px-8 mx-auto xl:px-5 py-5 lg:py-8 max-w-screen-lg ">
-  <div class="grid gap-10 md:grid-cols-3 lg:gap-10">
-
-
-  
+  <div class="flex flex-wrap justify-center gap-2 mb-10">
     
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    <button 
+      @click="activeFilter = &#34;active&#34;"
+      :class="activeFilter === &#34;active&#34; 
+        ? 'bg-primary-600 text-white border-primary-600 shadow-lg shadow-primary-500/25' 
+        : 'bg-gray-100 dark:bg-white/5 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-white/10 hover:bg-gray-200 dark:hover:bg-white/10 hover:border-gray-300 dark:hover:border-white/20'"
+      class="px-5 py-2.5 rounded-full text-sm font-medium border backdrop-blur-sm transition-all duration-300 ease-out cursor-pointer"
+    >
+      Ativo
+    </button>
+    
+    
+    
+    
+    
+    
+    
+    <button 
+      @click="activeFilter = &#34;stalled&#34;"
+      :class="activeFilter === &#34;stalled&#34; 
+        ? 'bg-primary-600 text-white border-primary-600 shadow-lg shadow-primary-500/25' 
+        : 'bg-gray-100 dark:bg-white/5 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-white/10 hover:bg-gray-200 dark:hover:bg-white/10 hover:border-gray-300 dark:hover:border-white/20'"
+      class="px-5 py-2.5 rounded-full text-sm font-medium border backdrop-blur-sm transition-all duration-300 ease-out cursor-pointer"
+    >
+      Finalizados
+    </button>
+    
+    
+    
+    
+    
+    
+    
+    <button 
+      @click="activeFilter = &#34;*&#34;"
+      :class="activeFilter === &#34;*&#34; 
+        ? 'bg-primary-600 text-white border-primary-600 shadow-lg shadow-primary-500/25' 
+        : 'bg-gray-100 dark:bg-white/5 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-white/10 hover:bg-gray-200 dark:hover:bg-white/10 hover:border-gray-300 dark:hover:border-white/20'"
+      class="px-5 py-2.5 rounded-full text-sm font-medium border backdrop-blur-sm transition-all duration-300 ease-out cursor-pointer"
+    >
+      All
+    </button>
+    
+    
+  </div>
   
 
-
-
-
-
-
-
-
-
-
-
-<div class="group bg-white/90 dark:bg-zinc-900/90 backdrop-blur-sm rounded-2xl ring-1 ring-zinc-900/5 dark:ring-white/10 shadow-lg overflow-hidden transition-all duration-300 ease-out hover:shadow-xl hover:shadow-primary-500/10 hover:-translate-y-2 focus-within:ring-2 focus-within:ring-primary-500/50" role="article" aria-labelledby="card-title-39ba29eb143ebc9f09b4d5ec190b2e2e">
+  
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-stagger="100">
     
-    <div class="relative overflow-hidden aspect-[16/9] bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-900">
+      
+      
+      
+      
+
+      
+      
       
       
         
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+      <article 
+        x-data="{ filters: [&#34;stalled&#34;,&#34;*&#34;] }"
+        x-show="filters.includes(activeFilter)"
+        x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 scale-95 translate-y-4"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-200"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-95"
+        class="group relative flex flex-col bg-white dark:bg-white/[0.03] backdrop-blur-xl rounded-2xl border border-gray-200 dark:border-white/[0.08] overflow-hidden hover:border-primary-500/50 hover:bg-gray-50 dark:hover:bg-white/[0.06] transition-all duration-300 hover:shadow-xl hover:shadow-primary-500/10 card-hover-lift"
+      >
+        
+        <div class="relative h-48 overflow-hidden">
+          
+          
+            
+              
+              <img 
+                src="/projects/jogo-confederacao-equador/featured_hu_76c1df21397db3ea.webp" 
+                alt="Extensão | Revolução de 1824 - Uma viagem digital pela Confederação do Equador"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              >
+            
+          
+          
+          
+          
+          
+          
+          <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/20 to-transparent"></div>
+        </div>
+
+        
+        <div class="p-5 flex flex-col flex-grow">
+          
+          <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+            <a href="/projects/jogo-confederacao-equador/" class="stretched-link">
+              Extensão | Revolução de 1824 - Uma viagem digital pela Confederação do Equador
+            </a>
+          </h3>
+          
+          
+          
           
           
             
           
           
-          <a href="/projects/jogo-confederacao-equador/"  class="block">
-            <img class="w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 object-contain" 
-                 srcset="/projects/jogo-confederacao-equador/featured_hu_34c8fab00af9539c.webp 400w, /projects/jogo-confederacao-equador/featured_hu_93272a9648d2f8b8.webp 600w, /projects/jogo-confederacao-equador/featured_hu_90c31c45b8a32716.webp 629w"
-                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                 src="/projects/jogo-confederacao-equador/featured_hu_34c8fab00af9539c.webp" 
-                 width="629" 
-                 height="450"
-                 loading="lazy" 
-                 decoding="async"
-                 fetchpriority="high"
-                 style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
-                 alt="Extensão | Revolução de 1824 - Uma viagem digital pela Confederação do Equador featured image">
-          </a>
-        
-      
-      
-      
-      <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-    </div>
-
-    
-    <div class="p-8 space-y-4">
-      
-
-      
-      <div class="flex items-center gap-2">
-        
-        <a href="/tags/confederacao-equador/">
-          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-800 dark:bg-primary-900/40 dark:text-primary-300">
-            Confederacao-Equador
-          </span>
-        </a>
-        
-      </div>
-      
-
-      <h3 id="card-title-39ba29eb143ebc9f09b4d5ec190b2e2e" class="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-200 leading-tight">
-        <a href="/projects/jogo-confederacao-equador/"  class="hover:underline">
-          Extensão | Revolução de 1824 - Uma viagem digital pela Confederação do Equador
+          <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 mb-4">
+            Projeto aprovado no edital Nº 28/2024-FACEPE Confederação do Equador - Pernambuco conta uma história de 200 anos
+          </p>
           
-        </a>
-      </h3>
-      
-      <p class="text-zinc-600 dark:text-zinc-400 text-base leading-relaxed line-clamp-3">
-        Projeto aprovado no edital Nº 28/2024-FACEPE Confederação do Equador - Pernambuco conta uma história de 200 anos
-      </p>
 
-      
-
-      
-      
-      
-      
-      
-    </div>
-</div>
-  
-    
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-<div class="group bg-white/90 dark:bg-zinc-900/90 backdrop-blur-sm rounded-2xl ring-1 ring-zinc-900/5 dark:ring-white/10 shadow-lg overflow-hidden transition-all duration-300 ease-out hover:shadow-xl hover:shadow-primary-500/10 hover:-translate-y-2 focus-within:ring-2 focus-within:ring-primary-500/50" role="article" aria-labelledby="card-title-f244dfeb1519de2eeaf77eacbea97f9c">
-    
-    <div class="relative overflow-hidden aspect-[16/9] bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-900">
-      
-      
-        
-          <a href="/projects/jogo-ifpe/"  class="block">
-            <img class="w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 object-contain"
-                 src="/projects/jogo-ifpe/featured.gif"
-                 width="600"
-                 height="542"
-                 loading="lazy"
-                 decoding="async"
-                 style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
-                 alt="Extensão | Um jogo para divulgação do IFPE Campus Paulista featured image">
-          </a>
-        
-      
-      
-      
-      <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-    </div>
-
-    
-    <div class="p-8 space-y-4">
-      
-
-      
-      <div class="flex items-center gap-2">
-        
-        <a href="/tags/pibex/">
-          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-800 dark:bg-primary-900/40 dark:text-primary-300">
-            Pibex
-          </span>
-        </a>
-        
-      </div>
-      
-
-      <h3 id="card-title-f244dfeb1519de2eeaf77eacbea97f9c" class="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-200 leading-tight">
-        <a href="/projects/jogo-ifpe/"  class="hover:underline">
-          Extensão | Um jogo para divulgação do IFPE Campus Paulista
           
-        </a>
-      </h3>
-      
-      <p class="text-zinc-600 dark:text-zinc-400 text-base leading-relaxed line-clamp-3">
-        Projeto aprovado no PIBEX IFPE 2021
-      </p>
+          
+          
+          
+          
 
-      
-
-      
-      
-      
-      
-      
-    </div>
-</div>
-  
+          
+          
+          
+          
+          
+          
+          
+        </div>
+      </article>
     
+      
+      
+      
+      
 
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-<div class="group bg-white/90 dark:bg-zinc-900/90 backdrop-blur-sm rounded-2xl ring-1 ring-zinc-900/5 dark:ring-white/10 shadow-lg overflow-hidden transition-all duration-300 ease-out hover:shadow-xl hover:shadow-primary-500/10 hover:-translate-y-2 focus-within:ring-2 focus-within:ring-primary-500/50" role="article" aria-labelledby="card-title-3292cb2b5bf744ad172b6452fd43b294">
-    
-    <div class="relative overflow-hidden aspect-[16/9] bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-900">
+      
+      
       
       
         
+          
+          
+        
+          
+          
+        
+          
+          
+        
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+      <article 
+        x-data="{ filters: [&#34;stalled&#34;,&#34;*&#34;] }"
+        x-show="filters.includes(activeFilter)"
+        x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 scale-95 translate-y-4"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-200"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-95"
+        class="group relative flex flex-col bg-white dark:bg-white/[0.03] backdrop-blur-xl rounded-2xl border border-gray-200 dark:border-white/[0.08] overflow-hidden hover:border-primary-500/50 hover:bg-gray-50 dark:hover:bg-white/[0.06] transition-all duration-300 hover:shadow-xl hover:shadow-primary-500/10 card-hover-lift"
+      >
+        
+        <div class="relative h-48 overflow-hidden">
+          
+          
+            
+              
+              <img 
+                src="/projects/jogo-ifpe/featured_hu_90e7e50c1a713b95.webp" 
+                alt="Extensão | Um jogo para divulgação do IFPE Campus Paulista"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              >
+            
+          
+          
+          
+          
+          
+          
+          <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/20 to-transparent"></div>
+        </div>
+
+        
+        <div class="p-5 flex flex-col flex-grow">
+          
+          <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+            <a href="/projects/jogo-ifpe/" class="stretched-link">
+              Extensão | Um jogo para divulgação do IFPE Campus Paulista
+            </a>
+          </h3>
+          
+          
+          
           
           
             
           
           
-          <a href="/projects/rl-mh/"  class="block">
-            <img class="w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 object-contain" 
-                 srcset="/projects/rl-mh/featured_hu_465636766b861d4d.webp 400w, /projects/rl-mh/featured_hu_67b70e39fd5aa4b9.webp 600w, /projects/rl-mh/featured_hu_1ed0231f9f0b150b.webp 800w, /projects/rl-mh/featured_hu_1cd27f64b3c9f9aa.webp 800w"
-                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                 src="/projects/rl-mh/featured_hu_465636766b861d4d.webp" 
-                 width="800" 
-                 height="422"
-                 loading="lazy" 
-                 decoding="async"
-                 
-                 style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
-                 alt="Inteligência de enxames com aprendizado de máquina por reforço para resolução de problemas de otimização featured image">
-          </a>
-        
-      
-      
-      
-      <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-    </div>
-
-    
-    <div class="p-8 space-y-4">
-      
-
-      
-      <div class="flex items-center gap-2">
-        
-        <a href="/tags/reinforcement-learning/">
-          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-800 dark:bg-primary-900/40 dark:text-primary-300">
-            Reinforcement Learning
-          </span>
-        </a>
-        
-      </div>
-      
-
-      <h3 id="card-title-3292cb2b5bf744ad172b6452fd43b294" class="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-200 leading-tight">
-        <a href="/projects/rl-mh/"  class="hover:underline">
-          Inteligência de enxames com aprendizado de máquina por reforço para resolução de problemas de otimização
+          <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 mb-4">
+            Projeto aprovado no PIBEX IFPE 2021
+          </p>
           
-        </a>
-      </h3>
-      
-      <p class="text-zinc-600 dark:text-zinc-400 text-base leading-relaxed line-clamp-3">
-        Inteligência de enxames é uma subárea de computação inteligente que compreende abordagens que se inspiram no comportamento inteligente emergente da interação entre seres vivos para …
-      </p>
 
-      
+          
+          
+          
+          
+          
 
-      
-      
-      
-      
-      
-    </div>
-</div>
-  
+          
+          
+          
+          
+          
+          
+          
+        </div>
+      </article>
     
+      
+      
+      
+      
 
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-<div class="group bg-white/90 dark:bg-zinc-900/90 backdrop-blur-sm rounded-2xl ring-1 ring-zinc-900/5 dark:ring-white/10 shadow-lg overflow-hidden transition-all duration-300 ease-out hover:shadow-xl hover:shadow-primary-500/10 hover:-translate-y-2 focus-within:ring-2 focus-within:ring-primary-500/50" role="article" aria-labelledby="card-title-31450eac3deb3dcee7236af4cb8d76b8">
-    
-    <div class="relative overflow-hidden aspect-[16/9] bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-900">
+      
+      
       
       
         
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+      <article 
+        x-data="{ filters: [&#34;active&#34;,&#34;*&#34;] }"
+        x-show="filters.includes(activeFilter)"
+        x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 scale-95 translate-y-4"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-200"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-95"
+        class="group relative flex flex-col bg-white dark:bg-white/[0.03] backdrop-blur-xl rounded-2xl border border-gray-200 dark:border-white/[0.08] overflow-hidden hover:border-primary-500/50 hover:bg-gray-50 dark:hover:bg-white/[0.06] transition-all duration-300 hover:shadow-xl hover:shadow-primary-500/10 card-hover-lift"
+      >
+        
+        <div class="relative h-48 overflow-hidden">
+          
+          
+            
+              
+              <img 
+                src="/projects/rl-mh/featured_hu_47f729a629a7c483.webp" 
+                alt="Inteligência de enxames com aprendizado de máquina por reforço para resolução de problemas de otimização"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              >
+            
+          
+          
+          
+          
+          
+          
+          <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/20 to-transparent"></div>
+        </div>
+
+        
+        <div class="p-5 flex flex-col flex-grow">
+          
+          <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+            <a href="/projects/rl-mh/" class="stretched-link">
+              Inteligência de enxames com aprendizado de máquina por reforço para resolução de problemas de otimização
+            </a>
+          </h3>
+          
+          
+          
+          
+          
+          
+          <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 mb-4">
+            <p>Inteligência de enxames é uma subárea de computação inteligente que compreende abordagens que se …</p>
+          </p>
+          
+
+          
+          
+          
+          
+          
+
+          
+          
+          
+          
+          
+          
+          
+        </div>
+      </article>
+    
+      
+      
+      
+      
+
+      
+      
+      
+      
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+      <article 
+        x-data="{ filters: [&#34;stalled&#34;,&#34;*&#34;] }"
+        x-show="filters.includes(activeFilter)"
+        x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 scale-95 translate-y-4"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-200"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-95"
+        class="group relative flex flex-col bg-white dark:bg-white/[0.03] backdrop-blur-xl rounded-2xl border border-gray-200 dark:border-white/[0.08] overflow-hidden hover:border-primary-500/50 hover:bg-gray-50 dark:hover:bg-white/[0.06] transition-all duration-300 hover:shadow-xl hover:shadow-primary-500/10 card-hover-lift"
+      >
+        
+        <div class="relative h-48 overflow-hidden">
+          
+          
+            
+              
+              <img 
+                src="/projects/pensamento-computacional/featured_hu_bba3d95f427e42a.webp" 
+                alt="Extensão | Desenvolvimento de um Jogo para o Estímulo do Pensamento Computacional"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              >
+            
+          
+          
+          
+          
+          
+          
+          <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/20 to-transparent"></div>
+        </div>
+
+        
+        <div class="p-5 flex flex-col flex-grow">
+          
+          <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+            <a href="/projects/pensamento-computacional/" class="stretched-link">
+              Extensão | Desenvolvimento de um Jogo para o Estímulo do Pensamento Computacional
+            </a>
+          </h3>
+          
+          
+          
           
           
             
           
           
-          <a href="/projects/pensamento-computacional/"  class="block">
-            <img class="w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 object-contain" 
-                 srcset="/projects/pensamento-computacional/featured_hu_a3504642f7475d52.webp 400w, /projects/pensamento-computacional/featured_hu_fefb4543656a141d.webp 450w"
-                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                 src="/projects/pensamento-computacional/featured_hu_a3504642f7475d52.webp" 
-                 width="450" 
-                 height="450"
-                 loading="lazy" 
-                 decoding="async"
-                 
-                 style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
-                 alt="Extensão | Desenvolvimento de um Jogo para o Estímulo do Pensamento Computacional featured image">
-          </a>
-        
-      
-      
-      
-      <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-    </div>
-
-    
-    <div class="p-8 space-y-4">
-      
-
-      
-      <div class="flex items-center gap-2">
-        
-        <a href="/tags/informatica-na-educacao/">
-          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-800 dark:bg-primary-900/40 dark:text-primary-300">
-            Informática Na Educação
-          </span>
-        </a>
-        
-      </div>
-      
-
-      <h3 id="card-title-31450eac3deb3dcee7236af4cb8d76b8" class="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-200 leading-tight">
-        <a href="/projects/pensamento-computacional/"  class="hover:underline">
-          Extensão | Desenvolvimento de um Jogo para o Estímulo do Pensamento Computacional
+          <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 mb-4">
+            Projeto aprovado no PIBEX IFPE 2019
+          </p>
           
-        </a>
-      </h3>
-      
-      <p class="text-zinc-600 dark:text-zinc-400 text-base leading-relaxed line-clamp-3">
-        Projeto aprovado no PIBEX IFPE 2019
-      </p>
 
-      
-
-      
-      
-      
-      
-      
-    </div>
-</div>
-  
-    
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-<div class="group bg-white/90 dark:bg-zinc-900/90 backdrop-blur-sm rounded-2xl ring-1 ring-zinc-900/5 dark:ring-white/10 shadow-lg overflow-hidden transition-all duration-300 ease-out hover:shadow-xl hover:shadow-primary-500/10 hover:-translate-y-2 focus-within:ring-2 focus-within:ring-primary-500/50" role="article" aria-labelledby="card-title-4b5e4d82c7e487dc01b5ca7fc1bf1fb9">
-    
-    <div class="relative overflow-hidden aspect-[16/9] bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-900">
-      
-      
-        
-          <a href="/projects/sistema-monitoramento/"  class="block">
-            <img class="w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 object-contain"
-                 src="/projects/sistema-monitoramento/featured.gif"
-                 width="600"
-                 height="300"
-                 loading="lazy"
-                 decoding="async"
-                 style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
-                 alt="Sistema de Monitoramento em Tempo Real de Qualidade de Água de um Rio featured image">
-          </a>
-        
-      
-      
-      
-      <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-    </div>
-
-    
-    <div class="p-8 space-y-4">
-      
-
-      
-      <div class="flex items-center gap-2">
-        
-        <a href="/tags/iot/">
-          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-800 dark:bg-primary-900/40 dark:text-primary-300">
-            IoT
-          </span>
-        </a>
-        
-      </div>
-      
-
-      <h3 id="card-title-4b5e4d82c7e487dc01b5ca7fc1bf1fb9" class="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-200 leading-tight">
-        <a href="/projects/sistema-monitoramento/"  class="hover:underline">
-          Sistema de Monitoramento em Tempo Real de Qualidade de Água de um Rio
           
-        </a>
-      </h3>
+          
+          
+          
+          
+
+          
+          
+          
+          
+          
+          
+          
+        </div>
+      </article>
+    
       
-      <p class="text-zinc-600 dark:text-zinc-400 text-base leading-relaxed line-clamp-3">
-        Projeto aprovado na chamada pública do NIC.BR
-      </p>
+      
+      
+      
 
       
+      
+      
+      
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
 
-      
-      
-      
-      
-      
-    </div>
-</div>
+      <article 
+        x-data="{ filters: [&#34;stalled&#34;,&#34;*&#34;] }"
+        x-show="filters.includes(activeFilter)"
+        x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 scale-95 translate-y-4"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-200"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-95"
+        class="group relative flex flex-col bg-white dark:bg-white/[0.03] backdrop-blur-xl rounded-2xl border border-gray-200 dark:border-white/[0.08] overflow-hidden hover:border-primary-500/50 hover:bg-gray-50 dark:hover:bg-white/[0.06] transition-all duration-300 hover:shadow-xl hover:shadow-primary-500/10 card-hover-lift"
+      >
+        
+        <div class="relative h-48 overflow-hidden">
+          
+          
+            
+              
+              <img 
+                src="/projects/sistema-monitoramento/featured_hu_aade65728c6ffc2a.webp" 
+                alt="Sistema de Monitoramento em Tempo Real de Qualidade de Água de um Rio"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              >
+            
+          
+          
+          
+          
+          
+          
+          <div class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/20 to-transparent"></div>
+        </div>
+
+        
+        <div class="p-5 flex flex-col flex-grow">
+          
+          <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+            <a href="/projects/sistema-monitoramento/" class="stretched-link">
+              Sistema de Monitoramento em Tempo Real de Qualidade de Água de um Rio
+            </a>
+          </h3>
+          
+          
+          
+          
+          
+            
+          
+          
+          <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 mb-4">
+            Projeto aprovado na chamada pública do NIC.BR
+          </p>
+          
+
+          
+          
+          
+          
+          
+
+          
+          
+          
+          
+          
+            
+          
+          
+            
+              
+              
+              
+              
+              
+              
+                
+                
+                
+                
+                  
+                
+                
+                
+                
+              
+              
+                
+                  
+                    
+                  
+                
+                
+                  
+                    
+                  
+                
+                
+              
+            
+              
+              
+              
+              
+              
+              
+                
+                
+                
+                
+                  
+                
+                
+                
+                
+              
+              
+                
+                  
+                    
+                  
+                
+                
+                  
+                    
+                  
+                
+                
+              
+            
+          
+          
+          <div class="flex items-center gap-3 pt-3 border-t border-gray-100 dark:border-white/5 mt-auto">
+            
+              
+              
+              
+              
+              
+              
+              
+                
+              
+              
+                
+              
+              <a 
+                href="https://github.com/cewebbr/mover-se_monitoramento-qualidade-agua" 
+                target="_blank" rel="noopener noreferrer"
+                class="relative z-10 inline-flex items-center gap-1.5 text-sm text-gray-600 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+                onclick="event.stopPropagation();"
+              >
+                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244"/></svg>
+                <span>Link</span>
+              </a>
+            
+              
+              
+              
+              
+              
+              
+              
+                
+              
+              
+                
+              
+              <a 
+                href="https://www.youtube.com/watch?v=w4K-ripyrR0" 
+                target="_blank" rel="noopener noreferrer"
+                class="relative z-10 inline-flex items-center gap-1.5 text-sm text-gray-600 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+                onclick="event.stopPropagation();"
+              >
+                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244"/></svg>
+                <span>Link</span>
+              </a>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+  </div>
+
   
-
-    </div>
+  
+  
+  
+  
+  
+  
+  
 </div>
-
-
-</div>
-
-
-
-
-
-
-
 
   </section>
 
