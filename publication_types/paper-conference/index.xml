@@ -5,7 +5,7 @@
     <link>https://rodrigoclira.github.io/publication_types/paper-conference/</link>
       <atom:link href="https://rodrigoclira.github.io/publication_types/paper-conference/index.xml" rel="self" type="application/rss+xml" />
     <description>Paper-Conference</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>pt-br</language><lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>pt-br</language><lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://rodrigoclira.github.io/media/icon_hu_b22adc9a7ee7cc2a.png</url>
       <title>Paper-Conference</title>
@@ -13,10 +13,42 @@
     </image>
     
     <item>
+      <title>Análise de Vibração para Monitoramento Preditivo de Ventiladores Utilizando uma Plataforma de Baixo Custo</title>
+      <link>https://rodrigoclira.github.io/publications/conference/2026/connepi-2/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://rodrigoclira.github.io/publications/conference/2026/connepi-2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Sistema de Monitoramento em Tempo Real de Qualidade de Água com Hardware de Prototipação: Uma Abordagem com IoT e Plataforma Web</title>
+      <link>https://rodrigoclira.github.io/publications/conference/2026/connepi-3/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://rodrigoclira.github.io/publications/conference/2026/connepi-3/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uma Arquitetura Aberta para Reconhecimento Inteligente de Animais Peçonhentos em Ambientes Domésticos</title>
+      <link>https://rodrigoclira.github.io/publications/conference/2026/connepi-1/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://rodrigoclira.github.io/publications/conference/2026/connepi-1/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Agentes de IA Conversacionais para Acesso a Dados Industriais: Um Caso de Uso na Stellantis</title>
       <link>https://rodrigoclira.github.io/publications/conference/2026/wcda/</link>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://rodrigoclira.github.io/publications/conference/2026/wcda/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Reinforcement Learning Boolean Binary Grey Wolf Optimizer</title>
+      <link>https://rodrigoclira.github.io/publications/conference/2026/lacci/</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://rodrigoclira.github.io/publications/conference/2026/lacci/</guid>
       <description></description>
     </item>
     
@@ -151,8 +183,7 @@
       <link>https://rodrigoclira.github.io/publications/conference/2023/bracis/</link>
       <pubDate>Wed, 27 Sep 2023 00:00:00 +0000</pubDate>
       <guid>https://rodrigoclira.github.io/publications/conference/2023/bracis/</guid>
-      <description>&lt;p&gt;If you&amp;rsquo;re unable to download the PDF directly, please request it through ResearchGate by clicking on the PDF icon. I&amp;rsquo;d be happy to share it with you&lt;/p&gt;
-</description>
+      <description></description>
     </item>
     
     <item>
