@@ -1,0 +1,1 @@
+.max-w-prose.md\:grid-cols-\[200px_auto\]{max-width:100%}@media(min-width:768px){.max-w-prose.md\:grid-cols-\[200px_auto\]{grid-template-columns:160px minmax(0,75ch)}}.max-w-prose.md\:grid-cols-\[200px_auto\]>div:nth-child(2){line-height:1.7}
